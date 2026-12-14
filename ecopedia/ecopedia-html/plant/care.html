@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Экопедия: вкладка «Уход»</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#1C4234;text-decoration:none}a:hover{color:#C81F68}
+.pg{font-family:Montserrat,Arial,sans-serif;color:#1C4234;background:#F8FAF7;font-size:13px;line-height:1.5}
+.nv a{color:#fff;font-weight:600;font-size:12px;letter-spacing:.04em;padding:19px 0}
+.nv a:hover{color:#AAC8AD}
+.rail button{width:40px;height:40px;border:0;border-radius:10px;background:#D2DECB;color:#1C4234;display:flex;align-items:center;justify-content:center;cursor:pointer}
+.ic{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.card{background:#fff;border-radius:14px;padding:18px 20px;margin-bottom:16px;box-shadow:0 1px 0 #E5EADF}
+.card h2{margin:0 0 10px;font-size:15px;font-weight:700}
+.card h3{margin:12px 0 2px;font-size:11px;font-weight:600;color:#4F6A5D;text-transform:uppercase;letter-spacing:.05em}
+.chip{display:inline-block;background:#E5EADF;border-radius:999px;padding:3px 11px;margin:0 4px 4px 0;font-size:12px}
+.tab{padding:12px 14px;font-weight:600;font-size:13px;color:#4F6A5D;border-bottom:3px solid transparent;white-space:nowrap}
+.tab.on{color:#1C4234;border-bottom-color:#DC2D78;background:#F1F3EC}
+.tab i{font-style:normal;font-weight:500;color:#6B8274;margin-left:4px;font-size:11px}
+.bar{height:6px;border-radius:3px;background:#E5EADF;position:relative;margin:6px 0 2px}
+.bar b{position:absolute;top:0;bottom:0;border-radius:3px;background:#8FAD93}
+.btn{border:0;border-radius:999px;padding:9px 18px;font-family:inherit;font-weight:600;font-size:13px;cursor:pointer}
+.row{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:7px 0;border-top:1px solid #F1F3EC}
+.qa{flex:1;background:#F8FAF7;border-radius:10px;padding:10px 12px}
+.qa span{display:block;font-size:11px;color:#4F6A5D}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.cal{display:grid;grid-template-columns:64px repeat(12,1fr);gap:3px;align-items:center;font-size:10px;color:#4F6A5D}
+.cal i{height:16px;border-radius:3px;background:#E5EADF}.cal i.a{background:#8FAD93}.cal i.b{background:#5B82A5}.cal i.c{background:#DC2D78}.cal i.d{background:#C8832F}
+.cal u{text-decoration:none;text-align:center}
+.ft a{color:#D2DECB}.ft a:hover{color:#fff}
+.av{width:34px;height:34px;border-radius:50%;background:#AAC8AD;display:flex;align-items:center;justify-content:center;font-weight:700;flex:none}
+</style>
+</head>
+<body>
+<div class="pg" style="min-height:100vh;display:flex;flex-direction:column">
+<div class="nv" style="height:56px;background:#1C4234;display:flex;align-items:center;gap:26px;padding:0 24px">
+<a href="../index.html" aria-label="Главная" style="padding:0;color:#AAC8AD"><svg class="ic" style="width:28px;height:28px" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V11M12 11c0-4 3-6 7-6 0 4-3 6-7 6zM12 14c0-3-2-5-6-5 0 3 2 5 6 5z"></path></svg></a>
+<a href="../index.html" style="border-bottom:3px solid #DC2D78">ЭКОПЕДИЯ</a><a href="#">ТРАВНИК</a><a href="#">КОСМЕТИКА</a><a href="#">РЕЦЕПТЫ</a><a href="#">КНИГИ</a><a href="#">СЕРВИСЫ</a><a href="#">СООБЩЕСТВО</a>
+<div style="flex:1"></div>
+<button class="btn" aria-label="Добавить" style="background:#DC2D78;color:#fff;width:34px;height:34px;padding:0;font-size:20px;line-height:1">+</button>
+<button class="btn" aria-label="Поиск" style="background:none;color:#fff;padding:6px"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-4-4"></path></svg></button>
+<span style="color:#fff;font-weight:600;font-size:12px">Ирина</span>
+</div>
+<div style="display:flex;align-items:stretch;flex:1">
+<div class="rail" style="width:64px;flex:none;background:#AAC8AD;padding:16px 0;display:flex;flex-direction:column;align-items:center;gap:10px">
+<button aria-label="Растения" style="background:#fff"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V11M12 11c0-4 3-6 7-6 0 4-3 6-7 6zM12 14c0-3-2-5-6-5 0 3 2 5 6 5z"></path></svg></button>
+<button aria-label="Грибы"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 6 0 0 1 16 0zM10 12v7h4v-7"></path></svg></button>
+<button aria-label="Болезни и вредители"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="13" rx="4" ry="6"></ellipse><path d="M12 7V4M8 11H4M16 11h4M8 16l-3 2M16 16l3 2"></path></svg></button>
+<button aria-label="Препараты и предметы"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3"></path></svg></button>
+<button aria-label="Практики"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"></path></svg></button>
+<button aria-label="Книги"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h10a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3zM5 17a3 3 0 0 1 3-3h10"></path></svg></button>
+<div style="flex:1;min-height:80px"></div>
+<button aria-label="Моя коллекция"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12v17l-6-4-6 4z"></path></svg></button>
+</div>
+<div style="flex:1;min-width:0;padding:0 24px 24px">
+<div style="padding:14px 0 6px;color:#4F6A5D;font-size:12px"><a href="#" style="color:#4F6A5D">Экопедия</a> › <a href="#" style="color:#4F6A5D">Растения</a> › <a href="#" style="color:#4F6A5D">Суккуленты</a> › <a href="#" style="color:#4F6A5D">Echeveria shaviana</a> › Уход</div>
+<div style="display:flex;gap:20px;align-items:center;background:#fff;border-radius:16px 16px 0 0;padding:18px 22px">
+<div data-picture-slot="" style="width:96px;height:72px;flex:none;border-radius:10px;background:#D2DECB;display:flex;align-items:center;justify-content:center;font-size:11px">Фото</div>
+<div style="flex:1"><div style="display:flex;align-items:baseline;gap:10px;flex-wrap:wrap"><h1 style="margin:0;font-size:24px;font-weight:700">Эхеверия Шавиана</h1><span style="color:#4F6A5D;font-style:italic">Echeveria shaviana E.Walther</span></div>
+<div style="margin-top:6px"><span class="chip">Сложность: лёгкая</span><span class="chip" style="background:#D2DECB">Не проверено экспертом</span><span class="chip" style="background:#F6E3C5">Питомцам: [токсичность]</span></div></div>
+</div>
+<div style="background:#fff;border-radius:0 0 16px 16px;border-top:1px solid #E5EADF;display:flex;overflow:hidden;margin-bottom:18px;position:sticky;top:0">
+<a class="tab" href="overview.html">Обзор</a><a class="tab on" href="care.html">Уход</a><a class="tab" href="health.html">Здоровье <i>3</i></a><a class="tab" href="propagation.html">Размножение</a><a class="tab" href="uses.html">Применение</a><a class="tab" href="cultivars.html">Сорта <i>7</i></a><a class="tab" href="products.html">Семена и товары <i>12</i></a><a class="tab" href="recipes.html">Рецепты <i>4</i></a><a class="tab" href="photos.html">Фото <i>48</i></a><a class="tab" href="discussion.html">Обсуждения <i>145</i></a>
+</div>
+<div style="display:flex;gap:18px;align-items:flex-start">
+<div style="flex:1.5;min-width:0">
+<div class="card"><h2>Условия содержания</h2>
+<div class="g3">
+<div class="qa"><span>Свет</span><b>Светолюбивый</b><div class="bar"><b style="left:55%;right:5%"></b></div></div>
+<div class="qa"><span>Температура</span><b>[от–до] °C</b><div class="bar"><b style="left:30%;right:25%"></b></div></div>
+<div class="qa"><span>Влажность воздуха</span><b>[уровень]</b><div class="bar"><b style="left:10%;right:70%"></b></div></div>
+<div class="qa"><span>Грунт</span><b>[тип, pH]</b><div class="bar"><b style="left:20%;right:50%"></b></div></div>
+<div class="qa"><span>Зона USDA</span><a href="#"><b>[от–до]</b></a><div class="bar"><b style="left:40%;right:20%"></b></div></div>
+<div class="qa"><span>Зона (Россия)</span><a href="#"><b>[зона]</b></a><div class="bar"><b style="left:25%;right:35%"></b></div></div>
+</div></div>
+<div class="card"><h2>Полив</h2>
+<div style="display:flex;gap:10px">
+<div class="qa"><span>Весна</span><b>[частота]</b><div class="bar"><b style="left:0;right:55%"></b></div></div>
+<div class="qa"><span>Лето</span><b>[частота]</b><div class="bar"><b style="left:0;right:35%"></b></div></div>
+<div class="qa"><span>Осень</span><b>[частота]</b><div class="bar"><b style="left:0;right:60%"></b></div></div>
+<div class="qa"><span>Зима</span><b>[частота]</b><div class="bar"><b style="left:0;right:85%"></b></div></div></div>
+<p style="margin:12px 0 8px">Умеренный полив. Правило полива: [описание из данных растения].</p>
+<span class="chip">Вода: [отстоянная]</span><span class="chip">Способ: [нижний / верхний]</span><a class="chip" href="#">Методы полива →</a></div>
+<div class="card"><h2>Подкормка</h2>
+<div class="row" style="border-top:0"><span>Весна — лето</span><b>[схема]</b><a href="#">[препарат]</a></div>
+<div class="row"><span>Осень</span><b>[схема]</b><a href="#">[препарат]</a></div>
+<div class="row"><span>Зима</span><b>[схема]</b><span style="color:#4F6A5D">—</span></div>
+<h3>Подходящие удобрения</h3>
+<div style="display:flex;gap:10px;margin-top:6px">
+<div class="qa"><a href="#"><b>[Удобрение 1]</b></a><span>NPK [N–P–K] · норма [доза] · 4,3</span></div>
+<div class="qa"><a href="#"><b>[Удобрение 2]</b></a><span>NPK [N–P–K] · норма [доза] · 4,0</span></div>
+<div class="qa"><a href="#"><b>[Удобрение 3]</b></a><span>NPK [N–P–K] · норма [доза] · 4,6</span></div></div>
+<p style="margin:12px 0 0"><button class="btn" style="background:#C81F68;color:#fff">Рассчитать дозу</button></p></div>
+<div class="card"><h2>Грунт и пересадка</h2>
+<div style="display:flex;gap:14px">
+<div style="flex:1"><h3 style="margin-top:0">Грунт</h3>[состав и дренаж]<div style="margin-top:6px"><span class="chip">[компонент]</span><span class="chip">[компонент]</span><span class="chip">[компонент]</span></div></div>
+<div style="flex:1"><h3 style="margin-top:0">Пересадка</h3>[частота, сезон, размер горшка]<div style="margin-top:6px"><a class="chip" href="#">Как пересадить →</a></div></div></div>
+<div class="row" style="margin-top:10px"><a href="#"><b>Почвосмесь для суккулентов</b></a><span style="color:#4F6A5D">Рецепт · [выход]</span></div></div>
+<div class="card"><h2>Зимовка и покой</h2>
+<div style="display:flex;gap:10px">
+<div class="qa"><span>Температура</span><b>[от–до] °C</b></div>
+<div class="qa"><span>Полив</span><b>[режим]</b></div>
+<div class="qa"><span>Свет</span><b>[режим]</b></div></div></div>
+<div class="card"><h2>Частые проблемы ухода</h2>
+<div class="row" style="border-top:0"><a href="#"><b>Мягкие, водянистые листья</b></a><span>Переувлажнение</span><span style="color:#4F6A5D">[что делать]</span></div>
+<div class="row"><a href="#"><b>Вытягивание, бледная окраска</b></a><span>Нехватка света</span><span style="color:#4F6A5D">[что делать]</span></div>
+<div class="row"><a href="#"><b>Сморщенные листья</b></a><span>Нехватка влаги</span><span style="color:#4F6A5D">[что делать]</span></div>
+<div class="row"><a href="#"><b>Белый пух в пазухах</b></a><span>Мучнистый червец</span><span style="color:#4F6A5D">[что делать]</span></div>
+<div class="row"><a href="#"><b>Потеря корней</b></a><span>Корневая гниль</span><span style="color:#4F6A5D">[что делать]</span></div>
+<p style="margin:10px 0 0"><a href="#"><b>Открыть вкладку «Здоровье» →</b></a></p></div>
+</div>
+<div style="flex:1;min-width:0">
+<div class="card"><h2>Календарь ухода</h2>
+<div class="cal"><span></span><u>Я</u><u>Ф</u><u>М</u><u>А</u><u>М</u><u>И</u><u>И</u><u>А</u><u>С</u><u>О</u><u>Н</u><u>Д</u>
+<span>Полив</span><i></i><i></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="b"></i><i></i><i></i>
+<span>Подкормка</span><i></i><i></i><i></i><i class="a"></i><i class="a"></i><i class="a"></i><i class="a"></i><i class="a"></i><i></i><i></i><i></i><i></i>
+<span>Пересадка</span><i></i><i></i><i class="d"></i><i class="d"></i><i class="d"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+<span>Цветение</span><i></i><i></i><i></i><i></i><i></i><i class="c"></i><i class="c"></i><i class="c"></i><i></i><i></i><i></i><i></i>
+<span>Покой</span><i class="a"></i><i class="a"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="a"></i><i class="a"></i></div>
+<p style="margin:10px 0 0;font-size:11px;color:#4F6A5D">Образец разметки: месяцы берутся из данных растения.</p></div>
+<div class="card"><h2>Затраты на уход</h2>
+<div class="row" style="border-top:0"><span>Сложность</span><b>Лёгкая</b></div>
+<div class="row"><span>Времени в месяц</span><b>[минут]</b></div>
+<div class="row"><span>Подходит новичкам</span><b>[да / нет]</b></div></div>
+<div class="card"><h2>Практики</h2>
+<div class="row" style="border-top:0"><a href="#">Методы полива</a><span style="color:#4F6A5D">→</span></div>
+<div class="row"><a href="#">Пересадка суккулентов</a><span style="color:#4F6A5D">→</span></div>
+<div class="row"><a href="#">Размножение листовыми черенками</a><span style="color:#4F6A5D">→</span></div>
+<div class="row"><a href="#">Зимовка суккулентов</a><span style="color:#4F6A5D">→</span></div></div>
+<div class="card"><h2>Книги по уходу</h2>
+<div class="row" style="border-top:0"><a href="#">[Книга о суккулентах]</a><span style="color:#4F6A5D">4,5</span></div>
+<div class="row"><a href="#">[Справочник по комнатным растениям]</a><span style="color:#4F6A5D">4,2</span></div></div>
+</div>
+</div>
+</div>
+<div style="width:320px;flex:none;box-sizing:border-box;padding:16px 24px 0;background:#E5EADF">
+<div class="card" style="display:flex;flex-direction:column;gap:8px"><button class="btn" style="background:#C81F68;color:#fff">Настроить напоминания</button><button class="btn" style="background:#D2DECB;color:#1C4234">Добавить в мою коллекцию</button></div>
+<div class="card"><h2>На этой странице</h2><div style="display:flex;flex-direction:column;gap:6px"><a href="#">Условия содержания</a><a href="#">Полив</a><a href="#">Подкормка</a><a href="#">Грунт и пересадка</a><a href="#">Зимовка и покой</a><a href="#">Частые проблемы</a></div></div>
+<div class="card"><h2>Сервисы</h2><div style="display:flex;flex-direction:column;gap:6px"><a href="#">Напоминания о поливе</a><a href="#">Калькулятор подкормок</a><a href="#">Диагностика по симптомам</a><a href="#">Календарь работ</a></div></div>
+</div>
+</div>
+<div class="ft" style="background:#1C4234;color:#D2DECB;padding:22px 24px;margin-top:auto;font-size:12px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap"><span>© 2026 Экопедия. Материалы не заменяют консультацию специалиста. Партнёрские ссылки помечены в тексте.</span><span><a href="#">О проекте</a> · <a href="#">Правила и модерация</a> · <a href="#">Политика конфиденциальности</a> · <a href="#">Контакты</a></span></div>
+</div>
+</body>
+</html>

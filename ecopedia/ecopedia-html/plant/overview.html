@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Экопедия: страница растения</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#1C4234;text-decoration:none}a:hover{color:#C81F68}
+.pg{font-family:Montserrat,Arial,sans-serif;color:#1C4234;background:#F8FAF7;font-size:13px;line-height:1.5}
+.nv a{color:#fff;font-weight:600;font-size:12px;letter-spacing:.04em;padding:19px 0}
+.nv a:hover{color:#AAC8AD}
+.rail button{width:40px;height:40px;border:0;border-radius:10px;background:#D2DECB;color:#1C4234;display:flex;align-items:center;justify-content:center;cursor:pointer}
+.ic{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.card{background:#fff;border-radius:14px;padding:18px 20px;margin-bottom:16px;box-shadow:0 1px 0 #E5EADF}
+.card h2{margin:0 0 10px;font-size:15px;font-weight:700}
+.card h3{margin:12px 0 2px;font-size:11px;font-weight:600;color:#4F6A5D;text-transform:uppercase;letter-spacing:.05em}
+.chip{display:inline-block;background:#E5EADF;border-radius:999px;padding:3px 11px;margin:0 4px 4px 0;font-size:12px}
+.tab{padding:12px 14px;font-weight:600;font-size:13px;color:#4F6A5D;border-bottom:3px solid transparent;white-space:nowrap}
+.tab.on{color:#1C4234;border-bottom-color:#DC2D78;background:#F1F3EC}
+.tab i{font-style:normal;font-weight:500;color:#6B8274;margin-left:4px;font-size:11px}
+.bar{height:6px;border-radius:3px;background:#E5EADF;position:relative;margin:6px 0 2px}
+.bar b{position:absolute;top:0;bottom:0;border-radius:3px;background:#8FAD93}
+.btn{border:0;border-radius:999px;padding:9px 18px;font-family:inherit;font-weight:600;font-size:13px;cursor:pointer}
+.row{display:flex;justify-content:space-between;align-items:center;padding:7px 0;border-top:1px solid #F1F3EC}
+.qa{flex:1;background:#F8FAF7;border-radius:10px;padding:10px 12px}
+.qa span{display:block;font-size:11px;color:#4F6A5D}
+.ft a{color:#D2DECB}.ft a:hover{color:#fff}.ft h4{margin:0 0 10px;font-size:12px;letter-spacing:.05em;color:#fff;text-transform:uppercase}.ft div div{margin-bottom:6px}
+.av{width:34px;height:34px;border-radius:50%;background:#AAC8AD;display:flex;align-items:center;justify-content:center;font-weight:700;flex:none}
+</style>
+</head>
+<body>
+<div class="pg" style="min-height:100vh;display:flex;flex-direction:column">
+<div class="nv" style="height:56px;background:#1C4234;display:flex;align-items:center;gap:26px;padding:0 24px">
+<a href="../index.html" aria-label="Главная" style="padding:0;color:#AAC8AD"><svg class="ic" style="width:28px;height:28px" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V11M12 11c0-4 3-6 7-6 0 4-3 6-7 6zM12 14c0-3-2-5-6-5 0 3 2 5 6 5z"></path></svg></a>
+<a href="../index.html" style="border-bottom:3px solid #DC2D78">ЭКОПЕДИЯ</a><a href="#">ТРАВНИК</a><a href="#">КОСМЕТИКА</a><a href="#">РЕЦЕПТЫ</a><a href="#">КНИГИ</a><a href="#">СЕРВИСЫ</a><a href="#">СООБЩЕСТВО</a>
+<div style="flex:1"></div>
+<button class="btn" aria-label="Добавить" style="background:#DC2D78;color:#fff;width:34px;height:34px;padding:0;font-size:20px;line-height:1">+</button>
+<button class="btn" aria-label="Поиск" style="background:none;color:#fff;padding:6px"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-4-4"></path></svg></button>
+<span style="color:#fff;font-weight:600;font-size:12px">Ирина</span>
+</div>
+<div style="display:flex;align-items:stretch;flex:1">
+<div class="rail" style="width:64px;flex:none;background:#AAC8AD;padding:16px 0;display:flex;flex-direction:column;align-items:center;gap:10px">
+<button aria-label="Растения" style="background:#fff"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V11M12 11c0-4 3-6 7-6 0 4-3 6-7 6zM12 14c0-3-2-5-6-5 0 3 2 5 6 5z"></path></svg></button>
+<button aria-label="Грибы"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 6 0 0 1 16 0zM10 12v7h4v-7"></path></svg></button>
+<button aria-label="Болезни и вредители"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="13" rx="4" ry="6"></ellipse><path d="M12 7V4M8 11H4M16 11h4M8 16l-3 2M16 16l3 2"></path></svg></button>
+<button aria-label="Препараты и предметы"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3"></path></svg></button>
+<button aria-label="Практики"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"></path></svg></button>
+<button aria-label="Книги"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h10a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3zM5 17a3 3 0 0 1 3-3h10"></path></svg></button>
+<div style="flex:1;min-height:80px"></div>
+<button aria-label="Моя коллекция"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12v17l-6-4-6 4z"></path></svg></button>
+</div>
+<div style="flex:1;min-width:0;padding:0 24px 24px">
+<div style="padding:14px 0 6px;color:#4F6A5D;font-size:12px"><a href="#" style="color:#4F6A5D">Экопедия</a> › <a href="#" style="color:#4F6A5D">Растения</a> › <a href="#" style="color:#4F6A5D">Суккуленты</a> › Echeveria shaviana</div>
+<div style="display:flex;gap:24px;background:#fff;border-radius:16px 16px 0 0;padding:22px">
+<div style="flex:1;min-width:0">
+<div style="display:flex;align-items:baseline;gap:10px;flex-wrap:wrap"><h1 style="margin:0;font-size:30px;font-weight:700">Эхеверия Шавиана</h1><span style="color:#4F6A5D;font-style:italic">Echeveria shaviana E.Walther</span></div>
+<div style="margin:8px 0 10px"><a class="chip" href="#">Род: Echeveria</a><a class="chip" href="#">Семейство: Толстянковые</a><a class="chip" href="#">7 гибридов</a></div>
+<div style="margin-bottom:12px"><span class="chip" style="background:#D2DECB">Не проверено экспертом</span><span class="chip" style="background:#F6E3C5">Питомцам: [токсичность]</span><span class="chip">Сложность: лёгкая</span></div>
+<p style="margin:0 0 14px;max-width:520px">Привлекательный суккулент с волнистыми серо-зелёными листьями, собранными в компактную розетку.</p>
+<div style="display:flex;gap:8px">
+<div class="qa"><span>Тип</span><a href="#"><b>Суккулент</b></a></div>
+<div class="qa"><span>Ареал</span><a href="#"><b>Мексика</b></a></div>
+<div class="qa"><span>Свет</span><b>Яркий рассеянный</b></div>
+<div class="qa"><span>Полив</span><b>Умеренный</b></div>
+<div class="qa"><span>Зоны</span><b>USDA [от–до]</b></div>
+<div class="qa"><span>Болезни</span><a href="#"><b>Корневая гниль</b></a></div>
+</div>
+</div>
+<div data-picture-slot="" style="width:360px;height:250px;flex:none;border-radius:12px;background:#D2DECB;display:flex;align-items:center;justify-content:center;color:#1C4234">Фото растения (галерея)</div>
+</div>
+<div style="background:#fff;border-radius:0 0 16px 16px;border-top:1px solid #E5EADF;display:flex;overflow:hidden;margin-bottom:18px;position:sticky;top:0">
+<a class="tab on" href="overview.html">Обзор</a><a class="tab" href="care.html">Уход</a><a class="tab" href="health.html">Здоровье <i>3</i></a><a class="tab" href="propagation.html">Размножение</a><a class="tab" href="uses.html">Применение</a><a class="tab" href="cultivars.html">Сорта <i>7</i></a><a class="tab" href="products.html">Семена и товары <i>12</i></a><a class="tab" href="recipes.html">Рецепты <i>4</i></a><a class="tab" href="photos.html">Фото <i>48</i></a><a class="tab" href="discussion.html">Обсуждения <i>145</i></a>
+</div>
+<div style="display:flex;gap:18px;align-items:flex-start">
+<div style="flex:1.45;min-width:0">
+<div class="card"><h2>Паспорт</h2>
+<h3>Научное название</h3>Echeveria shaviana E.Walther
+<h3>Народные названия</h3>Мексиканские куры, эхеверия Мексиканские куры и цыплята
+<h3>Источник описания</h3>Echeveria, 270, t. 5, fig. 142, 1972
+<h3>Типовой образец</h3>Мексика, Нуэво-Леон (Meyer &amp; Rogers 4812527)</div>
+<div class="card"><h2>Быстрый уход</h2>
+<div style="display:flex;gap:10px">
+<div class="qa"><span>Свет</span><b>Яркий рассеянный</b><div class="bar"><b style="left:55%;right:5%"></b></div></div>
+<div class="qa"><span>Полив</span><b>Умеренный</b><div class="bar"><b style="left:20%;right:60%"></b></div></div>
+<div class="qa"><span>Температура</span><b>[от–до] °C</b><div class="bar"><b style="left:30%;right:25%"></b></div></div>
+<div class="qa"><span>Подкормка</span><b>[схема]</b><div class="bar"><b style="left:10%;right:75%"></b></div></div>
+</div>
+<p style="margin:10px 0 0"><a href="#"><b>Подробный уход →</b></a></p></div>
+<div class="card"><h2>Внешний вид</h2>
+Розетки серо-зелёных или сине-серых листьев с восковым налётом и волнистыми краями; розоватый оттенок при ярком освещении.
+<h3>Цветки</h3>Колокольчатые, розовые снаружи, жёлто-оранжевые внутри; соцветие — разветвлённый стебель до 30 см. Время цветения: лето.
+<div style="display:flex;gap:8px;margin-top:12px">
+<div data-picture-slot="" style="flex:1;height:96px;border-radius:10px;background:#D2DECB;display:flex;align-items:center;justify-content:center">Фото</div>
+<div data-picture-slot="" style="flex:1;height:96px;border-radius:10px;background:#D2DECB;display:flex;align-items:center;justify-content:center">Фото</div>
+<div data-picture-slot="" style="flex:1;height:96px;border-radius:10px;background:#D2DECB;display:flex;align-items:center;justify-content:center">Фото</div></div></div>
+<div class="card"><h2>Этимология</h2>
+Видовой эпитет «shaviana» дан в честь Миссурийского ботанического сада (Shaw’s Garden), названного по имени его основателя и филантропа Генри Шоу (1800–1889).</div>
+<div class="card"><h2>Распространённые названия</h2>
+<div class="row" style="border-top:0"><span>Мексиканские куры</span><span style="color:#4F6A5D">Mexican Hens</span></div>
+<div class="row"><span>Эхеверия Мексиканские куры</span><span style="color:#4F6A5D">Mexican Hens Echeveria</span></div>
+<div class="row"><span>Мексиканские куры и цыплята</span><span style="color:#4F6A5D">Mexican Hens and Chicks</span></div></div>
+<div class="card"><h2>Безопасность</h2>
+<div class="row" style="border-top:0"><span>Людям</span><b>[токсичность]</b></div>
+<div class="row"><span>Кошкам и собакам</span><b>[токсичность]</b></div>
+<div class="row"><span>Аллергенность</span><b>[уровень]</b></div></div>
+<div class="card"><h2>Ареал</h2>
+<div data-picture-slot="" style="height:150px;border-radius:10px;background:#8FAD93;display:flex;align-items:center;justify-content:center">Карта ареала</div>
+<p style="margin:10px 0 0"><a class="chip" href="#">Мексика</a><a class="chip" href="#">Тамаулипас</a><a class="chip" href="#">Нуэво-Леон</a></p></div>
+<div class="card"><h2>Идентификаторы таксона</h2>
+<div class="row" style="border-top:0"><span>Catalogue of Life</span><a href="#">[ID]</a></div>
+<div class="row"><span>Plants of the World Online</span><a href="#">[ID]</a></div>
+<div class="row"><span>World Flora Online</span><a href="#">[ID]</a></div>
+<div class="row"><span>IPNI</span><a href="#">[ID]</a></div>
+<div class="row"><span>GBIF</span><a href="#">[ID]</a></div>
+<div class="row"><span>iNaturalist</span><a href="#">[ID]</a></div>
+<div class="row"><span>Open Tree of Life</span><a href="#">[ID]</a></div>
+<div class="row"><span>Royal Horticultural Society</span><a href="#">[ID]</a></div></div>
+<div class="card"><h2>Источники и проверка</h2>
+<a href="#">worldofsucculents.com</a> · <a href="#">www.ipni.org</a>
+<div class="row" style="margin-top:8px"><span>Уровень проверки</span><b>не проверено</b></div>
+<div class="row"><span>Создано · обновлено</span><b>11.05.2025 · mainAdmin</b></div>
+<div style="margin-top:12px;display:flex;gap:10px"><button class="btn" style="background:#C81F68;color:#fff">Предложить правку</button><button class="btn" style="background:#D2DECB;color:#1C4234">Внешние идентификаторы</button></div></div>
+</div>
+<div style="flex:1;min-width:0">
+<div class="card"><h2>Характеристики</h2>
+<h3>Форма</h3><span class="chip">Розеточная</span>
+<h3>Диаметр розетки, см</h3><div class="bar"><b style="left:0;right:0"></b></div>0 — 15
+<h3>Листья</h3><span class="chip">Обратнояйцевидные</span><span class="chip">Заострённые</span><span class="chip">Восковой налёт</span><span class="chip">Волнистые края</span>
+<h3>Цвет листьев</h3><span class="chip"><span style="display:inline-block;width:9px;height:9px;border-radius:50%;background:#8FAD93;margin-right:6px"></span>Зелёный</span><span class="chip"><span style="display:inline-block;width:9px;height:9px;border-radius:50%;background:#5B82A5;margin-right:6px"></span>Синий</span>
+<h3>Цвет при ярком свете</h3><span class="chip"><span style="display:inline-block;width:9px;height:9px;border-radius:50%;background:#DC2D78;margin-right:6px"></span>Розовый</span>
+<h3>Цветки</h3><span class="chip">Колокольчатые</span><span class="chip">Жёлтый</span><span class="chip">Оранжевый</span>
+<h3>Цветение</h3><span class="chip">Лето</span></div>
+<div class="card"><h2>Систематика</h2>
+<div class="row" style="border-top:0"><span>Царство</span><a href="#">Растения</a></div>
+<div class="row"><span>Порядок</span><a href="#">Камнеломкоцветные</a></div>
+<div class="row"><span>Семейство</span><a href="#">Толстянковые</a></div>
+<div class="row"><span>Род</span><a href="#">Эхеверия</a></div>
+<div class="row"><span>Вид</span><b>Эхеверия Шавиана</b></div></div>
+<div class="card"><h2>Применение</h2>
+<span class="chip" style="background:#D2DECB">Декоративное</span><span class="chip">Лекарственное — нет данных</span><span class="chip">Кулинарное — нет данных</span></div>
+</div>
+</div>
+<div class="card"><h2>Связанные материалы</h2>
+<div style="display:flex;gap:14px">
+<div class="qa"><b>Семена и товары</b>
+<div class="row"><a href="#">[Название товара]</a><span style="color:#4F6A5D">4,3</span></div>
+<div class="row"><a href="#">[Грунт для суккулентов]</a><span style="color:#4F6A5D">4,6</span></div>
+<div class="row"><a href="#">[Удобрение для суккулентов]</a><span style="color:#4F6A5D">4,1</span></div></div>
+<div class="qa"><b>Рецепты</b>
+<div class="row"><a href="#">Почвосмесь для суккулентов</a></div>
+<div class="row"><a href="#">Подкормка в период роста</a></div>
+<div class="row"><a href="#">Раствор от мучнистого червеца</a></div></div>
+<div class="qa"><b>Болезни и вредители</b>
+<div class="row"><a href="#">Корневая гниль</a></div>
+<div class="row"><a href="#">Мучнистый червец</a></div>
+<div class="row"><a href="#">Паутинный клещ</a></div></div>
+<div class="qa"><b>Практики и книги</b>
+<div class="row"><a href="#">Размножение листовыми черенками</a></div>
+<div class="row"><a href="#">Пересадка суккулентов</a></div>
+<div class="row"><a href="#">[Книга о суккулентах]</a></div></div>
+</div></div>
+<div class="card"><h2>Обсуждения <span style="font-weight:500;color:#4F6A5D">145</span></h2>
+<div style="display:flex;gap:12px;margin-bottom:14px"><div class="av">И</div><div><b>[Имя]</b> <span style="color:#4F6A5D">· [дата]</span><div>[Текст комментария о выращивании или уходе]</div></div></div>
+<div style="display:flex;gap:12px;margin-bottom:14px"><div class="av">М</div><div><b>[Имя]</b> <span style="color:#4F6A5D">· [дата]</span><div>[Ответ или вопрос по теме]</div></div></div>
+<div style="display:flex;gap:10px"><input aria-label="Ваш комментарий" placeholder="Напишите комментарий" style="flex:1;border:1px solid #D2DECB;border-radius:999px;padding:9px 16px;font-family:inherit;font-size:13px;color:#1C4234"><button class="btn" style="background:#C81F68;color:#fff">Отправить</button></div>
+<p style="margin:12px 0 0"><a href="#"><b>Все обсуждения →</b></a></p></div>
+</div>
+<div style="width:320px;flex:none;box-sizing:border-box;padding:16px 24px 0;background:#E5EADF">
+<div class="card" style="display:flex;flex-direction:column;gap:8px"><button class="btn" style="background:#C81F68;color:#fff">Добавить в мою коллекцию</button><button class="btn" style="background:#D2DECB;color:#1C4234">Отложить</button></div>
+<div class="card"><h2>На этой странице</h2><div style="display:flex;flex-direction:column;gap:6px"><a href="#">Паспорт</a><a href="#">Быстрый уход</a><a href="#">Внешний вид</a><a href="#">Безопасность</a><a href="#">Ареал</a><a href="#">Источники</a></div></div>
+<div class="card"><h2>Сервисы</h2><div style="display:flex;flex-direction:column;gap:6px"><a href="#">Напоминания о поливе</a><a href="#">Диагностика по симптомам</a><a href="#">Проверка токсичности</a><a href="#">Календарь работ</a></div></div>
+<div class="card"><h2>Похожие растения</h2>
+<div class="row" style="border-top:0"><a href="#">Echeveria elegans</a><span style="color:#4F6A5D">гибрид</span></div>
+<div class="row"><a href="#">Echeveria agavoides</a><span style="color:#4F6A5D">вид</span></div>
+<div class="row"><a href="#">Graptopetalum paraguayense</a><span style="color:#4F6A5D">другой род</span></div></div>
+<div class="card"><h2>Моя активность</h2>
+<div class="row" style="border-top:0"><span>Отложенное</span><b style="background:#DC2D78;color:#fff;border-radius:999px;padding:0 8px">125</b></div>
+<div class="row"><span>Сообщения</span><b style="background:#DC2D78;color:#fff;border-radius:999px;padding:0 8px">3</b></div>
+<div class="row"><span>История просмотров</span><a href="#">Открыть</a></div></div>
+</div>
+</div>
+<div class="ft" style="background:#1C4234;color:#D2DECB;padding:30px 24px 22px;margin-top:auto">
+<div style="display:flex;gap:48px;flex-wrap:wrap">
+<div style="flex:1.6;min-width:240px"><h4>Экопедия</h4><p style="margin:0">Энциклопедия растений, грибов и всего, что с ними связано. Материалы не заменяют консультацию врача, ветеринара или агронома.</p></div>
+<div style="flex:1"><h4>Разделы</h4><div><a href="#">Растения</a></div><div><a href="#">Грибы</a></div><div><a href="#">Болезни и вредители</a></div><div><a href="#">Препараты</a></div></div>
+<div style="flex:1"><h4>Библиотека</h4><div><a href="#">Травник</a></div><div><a href="#">Рецепты</a></div><div><a href="#">Книги</a></div><div><a href="#">Сервисы</a></div></div>
+<div style="flex:1"><h4>Проект</h4><div><a href="#">О проекте</a></div><div><a href="#">Правила и модерация</a></div><div><a href="#">Источники и проверка</a></div><div><a href="#">Контакты</a></div></div>
+</div>
+<div style="border-top:1px solid #35604F;margin-top:18px;padding-top:14px;font-size:12px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap"><span>© 2026 Экопедия. Партнёрские ссылки помечены в тексте.</span><span><a href="#">Политика конфиденциальности</a> · <a href="#">Условия использования</a></span></div>
+</div>
+</div>
+</body>
+</html>
