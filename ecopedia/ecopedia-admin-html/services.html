@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Админ-панель: Сервисы</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap">
+<style>
+body{margin:0}a{color:#1C4234;text-decoration:none}a:hover{color:#C81F68}
+.ad{font-family:Montserrat,Arial,sans-serif;color:#1C4234;background:#F4F6F1;font-size:13px;line-height:1.5;display:flex;min-height:100vh}
+.sb{width:248px;flex:none;background:#1C4234;color:#D2DECB;padding:18px 0}
+.sb h6{margin:16px 20px 6px;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#8FAD93;font-weight:600}
+.sb a{display:flex;justify-content:space-between;align-items:center;padding:8px 20px;color:#D2DECB;font-weight:500;border-left:3px solid transparent}
+.sb a:hover{background:#25503F;color:#fff}.sb a.on{background:#25503F;color:#fff;border-left-color:#DC2D78;font-weight:700}
+.sb b{background:#C81F68;color:#fff;border-radius:999px;font-size:11px;padding:0 7px}
+.mn{flex:1;min-width:0}.tp{height:56px;background:#fff;border-bottom:1px solid #E5EADF;display:flex;align-items:center;gap:16px;padding:0 24px}
+.ct{padding:0 24px 32px}.card{background:#fff;border-radius:14px;padding:18px 20px;margin-bottom:16px;box-shadow:0 1px 0 #E5EADF}
+.card h2{margin:0 0 10px;font-size:15px;font-weight:700}.btn{border:0;border-radius:999px;padding:8px 16px;font-family:inherit;font-weight:600;font-size:13px;cursor:pointer}
+.pr{background:#C81F68;color:#fff}.sc{background:#D2DECB;color:#1C4234}
+.chip{display:inline-block;background:#E5EADF;border-radius:999px;padding:2px 10px;margin:0 4px 4px 0;font-size:12px}
+.ok{background:#D2DECB}.wt{background:#F6E3C5}.bd{background:#F3C9BE}.id{background:#E5EADF;color:#4F6A5D}
+table{width:100%;border-collapse:collapse}th{text-align:left;font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:#4F6A5D;background:#F1F3EC;padding:8px 10px}
+td{padding:9px 10px;border-top:1px solid #F1F3EC;vertical-align:middle}
+.g2{display:grid;grid-template-columns:2fr 1fr;gap:16px;align-items:start}.g4{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.kp{background:#fff;border-radius:14px;padding:14px 16px}.kp span{display:block;font-size:11px;color:#4F6A5D;text-transform:uppercase;letter-spacing:.05em}.kp b{font-size:26px}
+.in{display:block;width:100%;box-sizing:border-box;border:1px solid #D2DECB;border-radius:10px;padding:8px 12px;font-family:inherit;font-size:13px;color:#1C4234;margin-top:4px;background:#fff}
+.fl{border:1px solid #D2DECB;background:#fff;border-radius:999px;padding:6px 14px;font-weight:600;font-size:13px;margin:0 4px 4px 0;display:inline-block}
+.bar{height:8px;border-radius:4px;background:#E5EADF;position:relative}.bar i{position:absolute;left:0;top:0;bottom:0;border-radius:4px;background:#5A8A70}
+.tab{padding:10px 14px;font-weight:600;color:#4F6A5D;border-bottom:3px solid transparent;display:inline-block}.tab.on{color:#1C4234;border-bottom-color:#DC2D78}
+.sw{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:middle}
+.tw{overflow-x:auto}
+@media (max-width:1100px){.g2{grid-template-columns:1fr}.g4{grid-template-columns:repeat(2,1fr)}.g3{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:820px){.ad{flex-direction:column}.sb{width:100%;display:flex;overflow-x:auto;padding:8px 0}.sb h6{display:none}.sb a{white-space:nowrap;border-left:0;border-bottom:3px solid transparent}.sb a.on{border-bottom-color:#DC2D78}.tp,.ct{padding-left:12px;padding-right:12px}.g4,.g3{grid-template-columns:1fr}.card{padding:14px}}
+</style>
+</head>
+<body>
+<div class="ad" style="min-height:100vh"><div class="sb"><div style="padding:0 20px 10px;color:#fff;font-weight:700;letter-spacing:.04em">ЭКОПЕДИЯ · АДМИН</div><h6>Обзор</h6><a href="dashboard.html">Дашборд</a><a href="analytics.html">Аналитика</a><h6>Контент</h6><a href="content.html">Страницы</a><a href="editor.html">Редактор страницы</a><a href="media.html">Медиатека</a><a href="buylinks.html">Ссылки «где купить»</a><h6>Структура</h6><a href="categories.html">Категории</a><a href="entities.html">Типы и поля</a><a href="dictionaries.html">Справочники</a><h6>Качество</h6><a href="moderation.html">Модерация<b>[N]</b></a><a href="reviews.html">Отзывы и комментарии<b>[N]</b></a><a href="verification.html">Проверка контента</a><h6>Сообщество</h6><a href="vreq.html">Верификация<b>[N]</b></a><a href="karma.html">Ростки и достижения</a><a href="utypes.html">Типы пользователей</a><h6>Система</h6><a href="users.html">Пользователи и роли</a><a href="services.html" class="on">Сервисы</a><a href="seo.html">SEO и редиректы</a><a href="import.html">Импорт и экспорт</a><a href="audit.html">Журнал действий</a><a href="settings.html">Настройки</a></div><div class="mn"><div class="tp"><input class="in" style="max-width:360px;margin:0" aria-label="Поиск по админке" placeholder="Поиск по админке"><div style="flex:1"></div><span style="font-weight:600">Ирина</span><span class="chip">Администратор</span></div><div class="ct"><div style="display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding:20px 0 16px"><div><h1 style="margin:0;font-size:26px">Сервисы</h1><div style="color:#4F6A5D">Калькуляторы, календари, определители</div></div><div><button class="btn pr">+ Сервис</button></div></div><div class="card"><h2>Сервисы</h2><div class="tw"><table><tr><th>Сервис</th><th>Тип</th><th>Данные</th><th>Включён</th></tr><tr><td><a href="#"><b>Нормы внесения</b></a></td><td>калькулятор</td><td>препараты, нормы</td><td><input type='checkbox' checked aria-label='Включён'></td></tr><tr><td><a href="#"><b>Посевной календарь</b></a></td><td>календарь</td><td>растения, регионы</td><td><input type='checkbox' checked aria-label='Включён'></td></tr><tr><td><a href="#"><b>Диагностика по симптомам</b></a></td><td>определитель</td><td>симптомы, причины</td><td><input type='checkbox' checked aria-label='Включён'></td></tr><tr><td><a href="#"><b>Проверка взаимодействий</b></a></td><td>проверка</td><td>предостережения</td><td><input type='checkbox' aria-label='Включён'></td></tr></table></div></div></div></div></div>
+</body>
+</html>

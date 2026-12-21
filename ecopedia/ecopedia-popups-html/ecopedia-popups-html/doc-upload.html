@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Попап: Загрузить документ</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap">
+<style>
+body{margin:0}a{color:#1C4234;text-decoration:none}a:hover{color:#C81F68}
+.ov{font-family:Montserrat,Arial,sans-serif;color:#1C4234;font-size:13px;line-height:1.5;min-height:100vh;background:#51695D;display:flex;align-items:center;justify-content:center;padding:24px;box-sizing:border-box}
+.ov.dr{justify-content:flex-end;align-items:stretch;padding:0}
+.dl{background:#fff;border-radius:18px;padding:24px;box-shadow:0 20px 60px rgba(0,0,0,.35);max-width:100%;box-sizing:border-box;max-height:calc(100vh - 48px);overflow:auto}
+.dr .dl{border-radius:18px 0 0 18px;max-height:none;width:420px}
+.dl h1{margin:0;font-size:20px}.hd{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin-bottom:6px}
+.x{border:0;background:#F1F3EC;border-radius:50%;width:32px;height:32px;font-size:18px;cursor:pointer;color:#1C4234}
+.btn{border:0;border-radius:999px;padding:10px 20px;font-family:inherit;font-weight:600;font-size:13px;cursor:pointer}.pr{background:#C81F68;color:#fff}.sc{background:#D2DECB;color:#1C4234}.dg{background:#B8432A;color:#fff}
+.in{display:block;width:100%;box-sizing:border-box;border:1px solid #D2DECB;border-radius:10px;padding:9px 12px;font-family:inherit;font-size:13px;color:#1C4234;margin-top:4px;background:#fff}
+.chip{display:inline-block;background:#E5EADF;border-radius:999px;padding:4px 12px;margin:0 6px 6px 0;font-size:12px;font-weight:600}.chip.on{background:#D2DECB;box-shadow:0 0 0 2px #5A8A70 inset}
+.tl{background:#F4F6F1;border-radius:12px;padding:14px 8px;text-align:center;font-weight:600;border:2px solid transparent}.tl.on{border-color:#5A8A70;background:#E5EADF}
+.g4{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:10px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:8px 0;border-top:1px solid #F1F3EC}
+.ft{display:flex;gap:10px;justify-content:flex-end;margin-top:20px;flex-wrap:wrap}
+.dz{border:2px dashed #AAC8AD;border-radius:12px;height:96px;display:flex;align-items:center;justify-content:center;margin-top:10px;color:#4F6A5D}
+.w{background:#F6E3C5;border-radius:10px;padding:10px 14px;margin-top:12px}
+table{width:100%;border-collapse:collapse}th{text-align:left;font-size:11px;text-transform:uppercase;color:#4F6A5D;background:#F1F3EC;padding:8px}td{padding:8px;border-top:1px solid #F1F3EC}
+@media (max-width:640px){.ov{align-items:flex-end;padding:0}.dl{width:100%!important;border-radius:18px 18px 0 0;max-height:92vh}.dr .dl{width:100%!important}.g4{grid-template-columns:repeat(2,1fr)}}
+</style>
+</head>
+<body>
+<div class="ov"><div class="dl" role="dialog" aria-modal="true" aria-label="Загрузить документ" style="width:520px"><div class="hd"><div><h1>Загрузить документ</h1><div style="color:#4F6A5D">Для заявки на верификацию</div></div><button class="x" aria-label="Закрыть" onclick="history.back()">×</button></div><label style="display:block;font-size:12px;font-weight:600;margin-top:12px">Тип документа<select class="in"><option>[Диплом, сертификат, регистрация, договор]</option></select></label><div class="dz">Файл (PDF или фото)</div><label style="display:block;font-size:12px;font-weight:600;margin-top:12px">Комментарий<textarea class="in" rows="3" placeholder="[..]"></textarea></label><div class="w">Документы видит только проверяющий администратор, хранятся закрыто и удаляются по сроку хранения.</div><label style="display:flex;gap:8px;align-items:center;margin-top:12px"><input type="checkbox"> Согласен на обработку данных для проверки</label><div class="ft"><button class="btn sc" onclick="history.back()">Отмена</button><button class="btn pr">Загрузить</button></div></div></div>
+</body>
+</html>
